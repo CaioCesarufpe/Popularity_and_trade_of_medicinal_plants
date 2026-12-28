@@ -1,0 +1,15 @@
+"specification","entries","p05","bh","bh_pos","bh_neg"
+"main",23,10,7,5,2
+"lag3",23,10,7,5,2
+"lag6",23,10,7,5,2
+"lag12",23,11,8,5,3
+"lag24",23,13,12,8,4
+"lag_auto",23,11,6,4,2
+"beta",23,16,13,2,11
+"ols",23,12,9,8,1
+"ols_original",23,11,8,7,1
+"no_season",23,9,6,4,2
+"symmetric",23,12,12,4,8
+"pre_pandemic",23,10,8,4,4
+"platform",23,9,6,3,3
+"eligibility_12_months",33,18,15,5,10

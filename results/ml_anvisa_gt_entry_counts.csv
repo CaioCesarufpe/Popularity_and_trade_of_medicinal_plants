@@ -1,0 +1,72 @@
+label,renisus_entry,anvisa,status,verified,present,valid_registration,eligible_its
+milefolio,Achillea millefolium L.,C/V,insufficient signal before 2009,0,False,True,False
+alho,Allium sativum L.,C/V,eligible,26,True,True,True
+babosa,Aloe spp* (A. vera (L) Burm. f. ou A. barbadensis Mill),C,eligible,90,True,False,True
+colonia,"Alpinia spp* (A. zerumbet (Pers.) B.L.Burtt & R.M.Sm., ou A. speciosa)",none,insufficient signal before 2009,17,True,False,False
+acajaiba,Anacardium occidentale L.,C,eligible,30,True,False,True
+abacaxi,Ananas comosus (L.) Merril,C/V,insufficient signal before 2009,195,True,True,False
+pau-ferro,Apuleia ferrea = Caesalpinia ferrea (Mart. ex Tul.) L.P.Queiroz,none,insufficient signal before 2009,0,False,False,False
+cajuru,Arrabidaea chica (Bonpl.) Verl.,none,insufficient signal before 2009,0,False,False,False
+absinto,Artemisia absinthium L.,C,insufficient signal before 2009,21,True,False,False
+carqueja amarga,Baccharis trimera (Less.) DC,C,eligible,208,True,False,True
+pata-de-vaca,"Bauhinia spp* (B. affinis Vogel, B. forficata Link ou B. variegata L.)",C,eligible,186,True,False,True
+picao preto,Bidens pilosa L.,none,no signal before 2009,197,True,False,False
+calendula,Calendula officinalis L.,C/V,insufficient signal before 2009,243,True,True,False
+andiroba,Carapa guianensis Aubl.,none,eligible,5,True,False,True
+guacatonga,Casearia sylvestris Sw.,C,insufficient signal before 2009,188,True,False,False
+camomila,Chamomilla recutita = Matricaria chamomilla = Matricaria recutita L.,C/V,no signal before 2009,703,True,True,False
+mastruco,Chenopodium ambrosioides L.,none,eligible,0,False,False,True
+copaifera,Copaifera spp* L.,none,no signal before 2009,29,True,False,False
+baleeira,Cordia spp* (C. curassavica (Jacq.) Roem. & Schult ou C. verbenacea DC),V,insufficient signal before 2009,157,True,True,False
+cana-do-brejo,Costus spp* (C. scaber Ruiz & Pav ou C. spicatus L.),V,insufficient signal before 2009,3,True,True,False
+marassacaca,Croton spp (C. cajucara Benth. ou C. zehntneri Pax & K.Hoffm.),none,insufficient signal before 2009,0,False,False,False
+acafrao,Curcuma longa L.,V,eligible,81,True,True,True
+alcachofra,Cynara scolymus L.,C/V,no variation,130,True,True,False
+veronica,Dalbergia subcymosa Ducke,none,insufficient signal before 2009,0,False,False,False
+marupa,Eleutherine plicata (Sw.) Herb.,none,no signal before 2009,0,False,False,False
+cavalinha,Equisetum arvense L.,C/V,no signal before 2009,55,True,True,False
+mulungu,Erythrina mulungu Mart.,C,insufficient signal before 2009,1,True,False,False
+eucalipto azul,Eucalyptus globulus Labill.,V,insufficient signal before 2009,66,True,True,False
+pitangueira,Eugenia uniflora L. ou Myrtus brasiliana*,none,eligible,36,True,False,True
+erva-doce,Foeniculum vulgare Mill,C,eligible,734,True,False,True
+soja,Glycine max (L.) Merr. ),C/V,eligible,1,True,True,True
+garra-do-diabo,Harpagophytum procumbens (Burch.) DC. ex Meisn,C/V,insufficient signal before 2009,0,False,True,False
+pinhao-roxo,Jatropha gossypiifolia L.,none,no signal before 2009,4,True,False,False
+chamba,Justicia pectoralis Jacq.,none,no signal before 2009,0,False,False,False
+folha da fortuna,Kalanchoe pinnata (Lam.) Pers = Bryophyllum calycinum Salisb.,C/V,no signal before 2009,3,True,True,False
+urtiga-branca,Lamium album L.,none,no signal before 2009,0,False,False,False
+alecrim-pimenta,Lippia sidoides Cham.,none,no signal before 2009,0,False,False,False
+malva-das-boticas,Malva sylvestris L.,C/V,insufficient signal before 2009,4,True,True,False
+espinheira-santa,Maytenus spp* (M. aquifolium Mart ou M. ilicifolia (Schrad.) Planch.),C/V,no signal before 2009,0,False,True,False
+poejo,Mentha pulegium Mill,none,insufficient signal before 2009,121,True,False,False
+menta,"Mentha spp L.* (M. crispa, M. piperita ou M. villosa)",C,eligible,112,True,False,True
+guaco,Mikania spp* (M. glomerata Spreng ou M. laevigata Schultz Bip. ex Baker),C/V,no signal before 2009,187,True,True,False
+melao-sao-caetano,Momordica charantia L.,none,insufficient signal before 2009,87,True,False,False
+amora,Morus L. sp*,none,eligible,518,True,False,True
+alfavacao,Ocimum gratissimum L.,none,insufficient signal before 2009,59,True,False,False
+babassu,Orbignya speciosa (Mart. ex Spreng.) Barb. Rodr.,none,eligible,0,False,False,True
+maracuja,"Passiflora L. spp* (P. alata, P. edulis ou P. incarnata)",C/V,eligible,371,True,True,True
+abacate,Persea Mill spp* (P. gratissima ou P. americana),C/V,eligible,25,True,True,True
+salsa,Petroselinum sativum L.,none,eligible,34,True,False,True
+erva-pombinha,"Phyllanthus L. spp* (P. amarus, P.niruri, P. tenellus e P. urinaria)",C,no signal before 2009,64,True,False,False
+tanchagem,Plantago major L.,C,insufficient signal before 2009,244,True,False,False
+sete-dores,Plectranthus barbatus Andrews,none,insufficient signal before 2009,12,True,False,False
+erva-de-bicho,Polygonum L. spp* (P. acre ou P. hydropiperoides),C/V,no signal before 2009,4,True,True,False
+beldroega,Portulaca pilosa L.,none,no signal before 2009,2,True,False,False
+goiaba,Psidium guajava L.,none,eligible,137,True,False,True
+roma,Punica granatum L.,none,eligible,66,True,False,True
+cascara-sagrada,Rhamnus purshiana DC.,C/V,no signal before 2009,0,False,True,False
+arruda,Ruta graveolens L.,C/V,eligible,188,True,True,True
+chorao-aurea,Salix alba L.,C/V,insufficient signal before 2009,0,False,True,False
+aroeira,Schinus terebinthifolius Raddi,C/V,insufficient signal before 2009,105,True,True,False
+jurubeba-verdadeira,Solanum paniculatum L.,C,insufficient signal before 2009,2,True,False,False
+arnica-brasileira,Solidago microglossa DC.,V,no variation,0,False,True,False
+barbatimao,Stryphnodendron adstringens (MART.),V,insufficient signal before 2009,2,True,True,False
+jambolao,Syzygium (Gaertn.) spp* (S. jambolanum ou S. cumini),C,eligible,414,True,False,True
+ipe-roxo,Tabebuia avellanedae Lorentz ex Griseb,none,no variation,148,True,False,False
+chinchilho,Tagetes minuta L.,none,no signal before 2009,0,False,False,False
+trevo-vermelho,Trifolium pratense L.,V,no signal before 2009,0,False,True,False
+unha-de-gato,Uncaria tomentosa (Willd. ex Roem. & Schult.) DC.,C,eligible,9,True,False,True
+boldo-africano,Vernonia condensata Backer,none,no signal before 2009,0,False,False,False
+assa-peixe,Vernonia spp* (V. ruficoma Schlechtd ou V. polyanthes (Sprengel)),none,insufficient signal before 2009,30,True,False,False
+gengibre,Zingiber officinale Roscoe,C/V,eligible,658,True,True,True

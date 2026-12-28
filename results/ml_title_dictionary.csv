@@ -1,0 +1,72 @@
+label,renisus_entry,pattern
+milefolio,Achillea millefolium L.,"mil.{0,2}folio|mil.{0,3}folhas|achillea"
+alho,Allium sativum L.,\balhos?\b|allium sat
+babosa,Aloe spp* (A. vera (L) Burm. f. ou A. barbadensis Mill),babosa|\baloe
+colonia,"Alpinia spp* (A. zerumbet (Pers.) B.L.Burtt & R.M.Sm., ou A. speciosa)",alpinia|(?<!capim )(?<!capim-)colonia
+acajaiba,Anacardium occidentale L.,caju|anacardium|acajaiba
+abacaxi,Ananas comosus (L.) Merril,abacaxi|ananas com
+pau-ferro,Apuleia ferrea = Caesalpinia ferrea (Mart. ex Tul.) L.P.Queiroz,"pau.{0,2}ferro|juca\b|caesalpinia fer|libidibia"
+cajuru,Arrabidaea chica (Bonpl.) Verl.,cajuru|crajiru|pariri|arrabidaea|fridericia
+absinto,Artemisia absinthium L.,absinto|losna|artemisia absinth
+carqueja amarga,Baccharis trimera (Less.) DC,carqueja|baccharis
+pata-de-vaca,"Bauhinia spp* (B. affinis Vogel, B. forficata Link ou B. variegata L.)","pata.{0,4}vaca|bauhinia"
+picao preto,Bidens pilosa L.,picao|bidens
+calendula,Calendula officinalis L.,calendula
+andiroba,Carapa guianensis Aubl.,andirob|carapa guian
+guacatonga,Casearia sylvestris Sw.,guacatonga|casearia syl|bugre
+camomila,Chamomilla recutita = Matricaria chamomilla = Matricaria recutita L.,camomil|matricaria|chamomil
+mastruco,Chenopodium ambrosioides L.,"mastru[cz]|erva.{0,4}santa maria|chenopodium|dysphania"
+copaifera,Copaifera spp* L.,copaif|copaib
+baleeira,Cordia spp* (C. curassavica (Jacq.) Roem. & Schult ou C. verbenacea DC),baleeira|balieira|cordia (verb|cura)|varronia
+cana-do-brejo,Costus spp* (C. scaber Ruiz & Pav ou C. spicatus L.),"cana.{0,4}brejo|cana.{0,4}macaco|\bcostus"
+marassacaca,Croton spp (C. cajucara Benth. ou C. zehntneri Pax & K.Hoffm.),"sacaca|croton (caju|zehn)|canela.{0,4}cunha"
+acafrao,Curcuma longa L.,acafrao|curcuma|turmeric|curcumin
+alcachofra,Cynara scolymus L.,alcachofra|cynara
+veronica,Dalbergia subcymosa Ducke,veronica|dalbergia sub
+marupa,Eleutherine plicata (Sw.) Herb.,marupa|eleutherine
+cavalinha,Equisetum arvense L.,cavalinha|equisetum
+mulungu,Erythrina mulungu Mart.,mulungu|erythrina
+eucalipto azul,Eucalyptus globulus Labill.,eucalipt|eucalyptus
+pitangueira,Eugenia uniflora L. ou Myrtus brasiliana*,pitang|eugenia unif
+erva-doce,Foeniculum vulgare Mill,"erva.{0,2}doce|funcho|foeniculum|fennel"
+soja,Glycine max (L.) Merr. ),\bsoja\b|glycine|\bsoy
+garra-do-diabo,Harpagophytum procumbens (Burch.) DC. ex Meisn,"garra.{0,4}diabo|harpagophytum"
+pinhao-roxo,Jatropha gossypiifolia L.,"pinhao.{0,2}roxo|jatropha"
+chamba,Justicia pectoralis Jacq.,\bchamba\b|justicia pect|\banador\b
+folha da fortuna,Kalanchoe pinnata (Lam.) Pers = Bryophyllum calycinum Salisb.,"folha.{0,4}fortuna|kalanchoe|bryophyllum|saiao|coirama"
+urtiga-branca,Lamium album L.,"lamium|urtiga.{0,2}branca"
+alecrim-pimenta,Lippia sidoides Cham.,"alecrim.{0,3}pimenta|lippia (sidoides|origanoides)"
+malva-das-boticas,Malva sylvestris L.,\bmalva
+espinheira-santa,Maytenus spp* (M. aquifolium Mart ou M. ilicifolia (Schrad.) Planch.),"espinheira.{0,2}santa|maytenus|monteverdia"
+poejo,Mentha pulegium Mill,poejo|mentha pul
+menta,"Mentha spp L.* (M. crispa, M. piperita ou M. villosa)",\bmentas?\b|hortela|\bmentha|peppermint
+guaco,Mikania spp* (M. glomerata Spreng ou M. laevigata Schultz Bip. ex Baker),guaco|mikania
+melao-sao-caetano,Momordica charantia L.,"mel(ao|oes).{0,4}s(ao|\.)?.{0,2}caetano|momordica"
+amora,Morus L. sp*,amora|amoreira|\bmorus
+alfavacao,Ocimum gratissimum L.,alfavac|ocimum grat
+babassu,Orbignya speciosa (Mart. ex Spreng.) Barb. Rodr.,"baba[cs]{1,2}u|orbignya|attalea"
+maracuja,"Passiflora L. spp* (P. alata, P. edulis ou P. incarnata)",maracuj|passiflora
+abacate,Persea Mill spp* (P. gratissima ou P. americana),abacat|persea
+salsa,Petroselinum sativum L.,\bsalsa\b|salsinha|petroselinum
+erva-pombinha,"Phyllanthus L. spp* (P. amarus, P.niruri, P. tenellus e P. urinaria)","quebra.{0,2}pedra|phyllanthus|erva.{0,2}pombinha"
+tanchagem,Plantago major L.,tanchagem|tan[sc]agem|transagem|plantago
+sete-dores,Plectranthus barbatus Andrews,"sete.{0,2}dores|boldo|plectranthus|coleus"
+erva-de-bicho,Polygonum L. spp* (P. acre ou P. hydropiperoides),"erva.{0,4}bicho|polygonum|persicaria"
+beldroega,Portulaca pilosa L.,beldroega|portulaca
+goiaba,Psidium guajava L.,goiab|psidium guaj
+roma,Punica granatum L.,\bromas?\b|romanzeira|romazeira|punica|pomegranate
+cascara-sagrada,Rhamnus purshiana DC.,"cascara.{0,2}sagrada|rhamnus|frangula"
+arruda,Ruta graveolens L.,arruda|ruta grav
+chorao-aurea,Salix alba L.,chorao|salix|salgueiro
+aroeira,Schinus terebinthifolius Raddi,aroeir|arueir|schinus
+jurubeba-verdadeira,Solanum paniculatum L.,jurubeba|solanum pan
+arnica-brasileira,Solidago microglossa DC.,arnica|solidago
+barbatimao,Stryphnodendron adstringens (MART.),barbatim|stryphnodendron
+jambolao,Syzygium (Gaertn.) spp* (S. jambolanum ou S. cumini),jambol|jamel|syzygium (cumini|jamb)
+ipe-roxo,Tabebuia avellanedae Lorentz ex Griseb,"ipe.{0,2}roxo|tabebuia|handroanthus|pau.{0,3}arco"
+chinchilho,Tagetes minuta L.,"chinchilho|tagetes min|cravo.{0,4}defunto"
+trevo-vermelho,Trifolium pratense L.,"trevo.{0,2}vermelho|trifolium|red clover"
+unha-de-gato,Uncaria tomentosa (Willd. ex Roem. & Schult.) DC.,"unha.{0,4}gato|uncaria"
+boldo-africano,Vernonia condensata Backer,"boldo.{0,4}(african|baian)|vernonia cond|gymnanthemum|aluma"
+assa-peixe,Vernonia spp* (V. ruficoma Schlechtd ou V. polyanthes (Sprengel)),"assa.{0,2}peixe|vernonia (poly|rufi)"
+gengibre,Zingiber officinale Roscoe,gengibre|ginger|zingiber

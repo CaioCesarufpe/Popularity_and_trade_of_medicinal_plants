@@ -1,0 +1,37 @@
+{
+  "title": "Data and code for: Exploring the popularity and trade of medicinal plants on the Brazilian internet",
+  "upload_type": "software",
+  "version": "v2.0.0",
+  "publication_date": "2026-12-28",
+  "description": "<p>Code and data to reproduce an exploratory analysis of the online popularity (Google Trends), e-commerce presence (Mercado Livre) and pharmaceutical registry (ANVISA) of the 71 entries of the Brazilian National List of Medicinal Plants of Interest to the Unified Health System (RENISUS). Version v2.0.0 accompanies the revised manuscript submitted to Acta Botanica Brasilica: final Mercado Livre database of 9,995 listings (7,012 with a title that names the plant), review of products outside the focal group, decision table, new and updated scripts, and documentation. Code is released under the MIT license; data created by the authors under CC BY 4.0 (see LICENSE-data.md).</p>",
+  "creators": [
+    {
+      "name": "Silva, Caio César Arruda Soares da",
+      "affiliation": "Universidade Federal de Pernambuco",
+      "orcid": "0009-0002-3649-1094"
+    },
+    {
+      "name": "Brito Junior, Valdir Moura",
+      "affiliation": "Universidade Federal de Pernambuco; Universidade Federal Rural de Pernambuco",
+      "orcid": "0009-0004-1530-4493"
+    },
+    {
+      "name": "Albuquerque, Ulysses Paulino",
+      "affiliation": "Universidade Federal de Pernambuco; Universidade Federal Rural de Pernambuco",
+      "orcid": "0000-0002-8131-8429"
+    }
+  ],
+  "keywords": [
+    "culturomics",
+    "Google Trends",
+    "interrupted time series",
+    "medicinal plants",
+    "RENISUS",
+    "e-commerce",
+    "herbal medicines",
+    "Mercado Livre",
+    "ANVISA"
+  ],
+  "license": "mit",
+  "language": "eng"
+}

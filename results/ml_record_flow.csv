@@ -1,0 +1,13 @@
+step,n
+Raw records,119953
+Filtered spreadsheets,15166
+Spreadsheets without records,7
+Unified table,15166
+Labels in the unified table,64
+After exclusion rules,15121
+After focal-group review,14928
+"Deduplicated (label, listing ID)",9995
+Distinct listing IDs,9074
+Labels,62
+Title names the entry,7012
+Labels with a title naming the entry,52

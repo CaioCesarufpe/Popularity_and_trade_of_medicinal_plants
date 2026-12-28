@@ -1,0 +1,72 @@
+gt_column,renisus_entry,label,anvisa,rows_after_manual_filter,records,records_named,pre_nonzero,post_nonzero,status,slope_change,q,trend_change,short
+achillea,Achillea millefolium L.,milefolio,C/V,0,0,0,2,134,insufficient signal before 2009,,,not assessed,Achillea millefolium
+allium,Allium sativum L.,alho,C/V,57,35,26,61,179,eligible,0.0125849276364338,2.75086432252459e-13,positive,Allium sativum
+aloe,Aloe spp* (A. vera (L) Burm. f. ou A. barbadensis Mill),babosa,C,257,99,90,58,179,eligible,0.0097765887421211,0.0268936545305363,positive,Aloe spp.
+alpinia,"Alpinia spp* (A. zerumbet (Pers.) B.L.Burtt & R.M.Sm., ou A. speciosa)",colonia,none,187,176,17,1,167,insufficient signal before 2009,,,not assessed,Alpinia spp.
+anacardium,Anacardium occidentale L.,acajaiba,C,30,30,30,61,179,eligible,0.0061570249459748,0.120186549182303,none detected,Anacardium occidentale
+ananas,Ananas comosus (L.) Merril,abacaxi,C/V,354,294,195,1,41,insufficient signal before 2009,,,not assessed,Ananas comosus
+apuleia,Apuleia ferrea = Caesalpinia ferrea (Mart. ex Tul.) L.P.Queiroz,pau-ferro,none,0,0,0,23,163,insufficient signal before 2009,,,not assessed,Apuleia ferrea
+arrabidaea,Arrabidaea chica (Bonpl.) Verl.,cajuru,none,3,2,0,1,142,insufficient signal before 2009,,,not assessed,Arrabidaea chica
+artemisia,Artemisia absinthium L.,absinto,C,45,26,21,12,176,insufficient signal before 2009,,,not assessed,Artemisia absinthium
+baccharis,Baccharis trimera (Less.) DC,carqueja amarga,C,457,243,208,50,179,eligible,-0.0022455643404665,0.854270561266483,none detected,Baccharis trimera
+bauhinia,"Bauhinia spp* (B. affinis Vogel, B. forficata Link ou B. variegata L.)",pata-de-vaca,C,385,199,186,35,179,eligible,-0.0439134784931685,0.0005776589325807,negative,Bauhinia spp.
+bidens,Bidens pilosa L.,picao preto,none,419,197,197,0,147,no signal before 2009,,,not assessed,Bidens pilosa
+calendula,Calendula officinalis L.,calendula,C/V,520,284,243,17,177,insufficient signal before 2009,,,not assessed,Calendula officinalis
+carapa,Carapa guianensis Aubl.,andiroba,none,11,9,5,45,179,eligible,0.0032875334998956,0.845963683476705,none detected,Carapa guianensis
+casearia,Casearia sylvestris Sw.,guacatonga,C,419,204,188,5,166,insufficient signal before 2009,,,not assessed,Casearia sylvestris
+chamomilla,Chamomilla recutita = Matricaria chamomilla = Matricaria recutita L.,camomila,C/V,1518,974,703,0,131,no signal before 2009,,,not assessed,Chamomilla recutita
+chenopodium,Chenopodium ambrosioides L.,mastruco,none,0,0,0,47,179,eligible,-0.0042474916711556,0.726266779814878,none detected,Chenopodium ambrosioides
+copaifera,Copaifera spp* L.,copaifera,none,32,29,29,0,65,no signal before 2009,,,not assessed,Copaifera spp.
+cordia,Cordia spp* (C. curassavica (Jacq.) Roem. & Schult ou C. verbenacea DC),baleeira,V,304,162,157,10,166,insufficient signal before 2009,,,not assessed,Cordia spp.
+costus,Costus spp* (C. scaber Ruiz & Pav ou C. spicatus L.),cana-do-brejo,V,3,3,3,2,126,insufficient signal before 2009,,,not assessed,Costus spp.
+croton,Croton spp (C. cajucara Benth. ou C. zehntneri Pax & K.Hoffm.),marassacaca,none,26,25,0,11,160,insufficient signal before 2009,,,not assessed,Croton spp.
+curcuma,Curcuma longa L.,acafrao,V,155,102,81,34,130,eligible,0.0094367873793404,0.745298901627483,none detected,Curcuma longa
+cynara,Cynara scolymus L.,alcachofra,C/V,254,146,130,0,0,no variation,,,not assessed,Cynara scolymus
+dalbergia,Dalbergia subcymosa Ducke,veronica,none,54,54,0,1,1,insufficient signal before 2009,,,not assessed,Dalbergia subcymosa
+eleutherine,Eleutherine plicata (Sw.) Herb.,marupa,none,12,0,0,0,5,no signal before 2009,,,not assessed,Eleutherine plicata
+equisetum,Equisetum arvense L.,cavalinha,C/V,130,57,55,0,136,no signal before 2009,,,not assessed,Equisetum arvense
+erythrina,Erythrina mulungu Mart.,mulungu,C,4,4,1,21,177,insufficient signal before 2009,,,not assessed,Erythrina mulungu
+eucalyptus,Eucalyptus globulus Labill.,eucalipto azul,V,92,66,66,2,130,insufficient signal before 2009,,,not assessed,Eucalyptus globulus
+eugenia,Eugenia uniflora L. ou Myrtus brasiliana*,pitangueira,none,36,36,36,60,179,eligible,0.0060170641432412,0.0897881009814829,none detected,Eugenia uniflora
+foeniculum,Foeniculum vulgare Mill,erva-doce,C,1601,1072,734,39,179,eligible,-0.0031598682246618,0.845963683476705,none detected,Foeniculum vulgare
+glycine,Glycine max (L.) Merr. ),soja,C/V,72,6,1,61,179,eligible,0.0477452520660963,9.16460475882958e-13,positive,Glycine max
+harpagophytum,Harpagophytum procumbens (Burch.) DC. ex Meisn,garra-do-diabo,C/V,0,0,0,13,179,insufficient signal before 2009,,,not assessed,Harpagophytum procumbens
+jatropha,Jatropha gossypiifolia L.,pinhao-roxo,none,8,8,4,0,2,no signal before 2009,,,not assessed,Jatropha gossypiifolia
+justicia,Justicia pectoralis Jacq.,chamba,none,359,304,0,0,86,no signal before 2009,,,not assessed,Justicia pectoralis
+kalanchoe,Kalanchoe pinnata (Lam.) Pers = Bryophyllum calycinum Salisb.,folha da fortuna,C/V,10,6,3,0,100,no signal before 2009,,,not assessed,Kalanchoe pinnata
+lamium,Lamium album L.,urtiga-branca,none,2,2,0,0,89,no signal before 2009,,,not assessed,Lamium album
+lippia,Lippia sidoides Cham.,alecrim-pimenta,none,18,8,0,0,35,no signal before 2009,,,not assessed,Lippia sidoides
+malva,Malva sylvestris L.,malva-das-boticas,C/V,74,73,4,2,58,insufficient signal before 2009,,,not assessed,Malva sylvestris
+maytenus,Maytenus spp* (M. aquifolium Mart ou M. ilicifolia (Schrad.) Planch.),espinheira-santa,C/V,0,0,0,0,69,no signal before 2009,,,not assessed,Maytenus spp.
+mentha_pulegium,Mentha pulegium Mill,poejo,none,248,132,121,12,175,insufficient signal before 2009,,,not assessed,Mentha pulegium
+mentha,"Mentha spp L.* (M. crispa, M. piperita ou M. villosa)",menta,C,198,185,112,52,130,eligible,0.0060005811274701,0.456708959046702,none detected,Mentha spp.
+mikania,Mikania spp* (M. glomerata Spreng ou M. laevigata Schultz Bip. ex Baker),guaco,C/V,396,196,187,0,57,no signal before 2009,,,not assessed,Mikania spp.
+momordica,Momordica charantia L.,melao-sao-caetano,none,168,87,87,3,130,insufficient signal before 2009,,,not assessed,Momordica charantia
+morus,Morus L. sp*,amora,none,834,697,518,41,161,eligible,-0.0400861917871326,2.04935549276977e-05,negative,Morus sp.
+ocimum,Ocimum gratissimum L.,alfavacao,none,96,67,59,1,22,insufficient signal before 2009,,,not assessed,Ocimum gratissimum
+orbignya,Orbignya speciosa (Mart. ex Spreng.) Barb. Rodr.,babassu,none,1,0,0,50,179,eligible,0.0185732606004628,0.0101019384029681,positive,Orbignya speciosa
+passiflora,"Passiflora L. spp* (P. alata, P. edulis ou P. incarnata)",maracuja,C/V,478,465,371,61,140,eligible,-0.0003356001347353,0.911808995772482,none detected,Passiflora spp.
+persea,Persea Mill spp* (P. gratissima ou P. americana),abacate,C/V,488,256,25,49,179,eligible,0.0060296304543311,0.445332548022823,none detected,Persea spp.
+petroselinum,Petroselinum sativum L.,salsa,none,131,102,34,39,179,eligible,-0.0186490343076998,0.0897881009814829,none detected,Petroselinum sativum
+phyllanthus,"Phyllanthus L. spp* (P. amarus, P.niruri, P. tenellus e P. urinaria)",erva-pombinha,C,65,64,64,0,21,no signal before 2009,,,not assessed,Phyllanthus spp.
+plantago,Plantago major L.,tanchagem,C,594,256,244,21,179,insufficient signal before 2009,,,not assessed,Plantago major
+plectranthus,Plectranthus barbatus Andrews,sete-dores,none,16,13,12,4,161,insufficient signal before 2009,,,not assessed,Plectranthus barbatus
+polygonum,Polygonum L. spp* (P. acre ou P. hydropiperoides),erva-de-bicho,C/V,27,7,4,0,1,no signal before 2009,,,not assessed,Polygonum spp.
+portulaca,Portulaca pilosa L.,beldroega,none,17,16,2,0,1,no signal before 2009,,,not assessed,Portulaca pilosa
+psidium,Psidium guajava L.,goiaba,none,182,142,137,38,179,eligible,-0.0151128421602498,0.284289379643145,none detected,Psidium guajava
+punica,Punica granatum L.,roma,none,312,294,66,34,179,eligible,-0.0100180842693907,0.445332548022823,none detected,Punica granatum
+rhamnus,Rhamnus purshiana DC.,cascara-sagrada,C/V,55,55,0,0,24,no signal before 2009,,,not assessed,Rhamnus purshiana
+ruta,Ruta graveolens L.,arruda,C/V,364,209,188,56,179,eligible,0.0178138053629566,0.148798254189341,none detected,Ruta graveolens
+salix,Salix alba L.,chorao-aurea,C/V,2,2,0,2,150,insufficient signal before 2009,,,not assessed,Salix alba
+schinus,Schinus terebinthifolius Raddi,aroeira,C/V,125,113,105,21,179,insufficient signal before 2009,,,not assessed,Schinus terebinthifolius
+solanum,Solanum paniculatum L.,jurubeba-verdadeira,C,37,30,2,25,179,insufficient signal before 2009,,,not assessed,Solanum paniculatum
+solidago,Solidago microglossa DC.,arnica-brasileira,V,0,0,0,0,0,no variation,,,not assessed,Solidago microglossa
+stryphnodendron,Stryphnodendron adstringens (MART.),barbatimao,V,8,2,2,29,179,insufficient signal before 2009,,,not assessed,Stryphnodendron adstringens
+syzygium,Syzygium (Gaertn.) spp* (S. jambolanum ou S. cumini),jambolao,C,839,430,414,41,179,eligible,-0.0234956739004273,0.0897881009814829,none detected,Syzygium spp.
+tabebuia,Tabebuia avellanedae Lorentz ex Griseb,ipe-roxo,none,345,173,148,0,0,no variation,,,not assessed,Tabebuia avellanedae
+tagetes,Tagetes minuta L.,chinchilho,none,16,5,0,0,24,no signal before 2009,,,not assessed,Tagetes minuta
+trifolium,Trifolium pratense L.,trevo-vermelho,V,0,0,0,0,139,no signal before 2009,,,not assessed,Trifolium pratense
+uncaria,Uncaria tomentosa (Willd. ex Roem. & Schult.) DC.,unha-de-gato,C,12,12,9,49,179,eligible,0.0084115987130174,0.274350926677053,none detected,Uncaria tomentosa
+vernonia_condensata,Vernonia condensata Backer,boldo-africano,none,29,28,0,0,43,no signal before 2009,,,not assessed,Vernonia condensata
+vernonia,Vernonia spp* (V. ruficoma Schlechtd ou V. polyanthes (Sprengel)),assa-peixe,none,35,35,30,9,171,insufficient signal before 2009,,,not assessed,Vernonia spp.
+zingiber,Zingiber officinale Roscoe,gengibre,C/V,1140,987,658,61,132,eligible,0.0138143484861406,0.0004088722951409,positive,Zingiber officinale
